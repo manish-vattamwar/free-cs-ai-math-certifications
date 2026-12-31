@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS, AI, and math credentials</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <p class="eyebrow">Compiled 31 Dec 2026 · public provider pages</p>
+    <h1>CS, AI, and math credentials</h1>
+    <p class="lede">
+      Free certificates, free exams, skill badges, and the paid exams that sit behind free training.
+      A certificate of completion is not a proctored certification. The labels say which is which.
+    </p>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="filters">
+    <label class="search">
+      <span>Search</span>
+      <input id="q" type="search" placeholder="Python, linear algebra, AZ-900, Oracle…" />
+    </label>
+    <div class="groups" id="groups"></div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <main id="list"></main>
+
+  <footer>
+    <p>
+      Fees are US list prices when a public figure was found, and they vary by country.
+      Rows marked <em>needs confirmation</em> were named in a 2026 catalog but not re-opened course by course.
+      This project is not affiliated with the providers.
+    </p>
+  </footer>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
